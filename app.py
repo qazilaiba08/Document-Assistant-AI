@@ -22,7 +22,7 @@ st.title("📄 AI Document Assistant")
 st.caption("Upload documents or load supported files from a public Google Drive link, then ask questions.")
 
 SUPPORTED_EXTENSIONS = {".pdf", ".docx", ".txt", ".md"}
-EMBEDDING_MODEL_NAME=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
+EMBEDDING_MODEL_NAME="openai/gpt-oss-120b"
 
 
 # -------------------- Document extraction --------------------
